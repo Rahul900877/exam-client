@@ -1,0 +1,113 @@
+.otp-input {
+  text-align: center;
+  letter-spacing: 0.35em;
+  font-weight: 600;
+  font-size: 18px !important;
+}
+
+.demo-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--color-warning);
+  background: var(--color-warning-soft);
+  border: 1px solid rgba(184, 114, 28, 0.25);
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 22px;
+}
+
+.demo-banner-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: rgba(184, 114, 28, 0.16);
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Verification method selector (email OR phone, not both)                */
+/* ---------------------------------------------------------------------- */
+.method-select-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.method-select {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.method-option {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.method-option:hover {
+  border-color: var(--color-border-strong);
+}
+
+.method-option--active {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+.method-option input[type='radio'] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.method-option-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.method-option-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.method-option-value {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.method-hint {
+  font-size: 13px;
+  color: var(--color-text-faint);
+  margin-bottom: 10px;
+}
+
+@media (max-width: 520px) {
+  .method-select {
+    grid-template-columns: 1fr;
+  }
+}
